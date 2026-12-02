@@ -11,13 +11,13 @@
       "name": "Server 1 (HDHub4u)",
       "enabled": true,
       "priority": 1,
-      "baseUrl": "https://new16.hdhub4u.cl",
+      "baseUrl": "https://new17.hdhub4u.cl",
       "mirrors": [
-        "https://new16.hdhub4u.cl",
-        "https://new15.hdhub4u.cl",
-        "https://vfilm.pro",
+        "https://new17.hdhub4u.cl",
+        "https://new17.hdhub4u.cl",
+        "https://hdhub4u.tv",
         "https://hdhub4u.skin",
-        "https://hdhub4u.pro"
+        "https://hdhub4u.hot
       ],
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
