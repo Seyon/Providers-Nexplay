@@ -57,14 +57,14 @@
       "name": "Server 3 (Movies4u)",
       "enabled": true,
       "priority": 3,
-      "baseUrl": "https://new9.movies4u.garden",
+      "baseUrl": "https://new10.movies4u.garden",
       "mirrors": [
-        "https://new9.movies4u.garden",
+        "https://new10.movies4u.garden",
         "https://movies4u.foo"
       ],
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-        "Referer": "https://new9.movies4u.garden/"
+        "Referer": "https://new10.movies4u.garden/"
       },
       "features": {
         "movieResolution": true,
